@@ -1,0 +1,13 @@
+## Interface: 16001, 16002
+## Title: WalkerDead
+## Notes: Warlock: warns you when your Voidwalker is about to die and adds a panic button to sacrifice and resummon it.
+## Notes-deDE: Hexenmeister: warnt, wenn dein Leerwandler fast tot ist, und bringt einen Panikknopf zum Opfern und Neubeschwören mit.
+## Author: Manuel Gerke
+## Version: 1.5.0
+## IconTexture: Interface\Icons\Spell_Shadow_SummonVoidWalker
+## X-License: MIT
+## X-Curse-Project-ID: 1883986
+## SavedVariables: WalkerDeadDB
+
+Locales.lua
+WalkerDead.lua
